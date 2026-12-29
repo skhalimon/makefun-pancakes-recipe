@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-Line Recipe for the Perfect Pancakes - one-line entry.
+# Entry: One-Line Recipe for the Perfect Pancakes - one-line entry.
 import os
 import sys
 from pathlib import Path
